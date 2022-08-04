@@ -2,7 +2,7 @@ This page will explain how to make music with in Amethyst Blocks is a semi-autom
 
 **Warning: This might be difficult without knowledge of music theory and music notation software.**
 
-For this example, I will use MuseScore. MuseScore is a music notation software that allows you to create digital sheet music.
+For this example, I will use [MuseScore](https://musescore.org/en). MuseScore is a music notation software that allows you to create digital sheet music. [Link to browse sheet music on MuseScore](https://musescore.com/sheetmusic)
 If you want to use already existing music, look at public domain sheet music. This can be downloaded without MuseScore pro.
 
 I will also be using an application I made called "MusicXMLConverter". It takes in MusicXML files and creates txt files that can be inserted into AmethystSong commands. Go [here](https://github.com/spike9743/AmethystSongMusicXMLConverter) to download the latest release.
