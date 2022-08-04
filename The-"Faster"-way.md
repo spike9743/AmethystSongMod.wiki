@@ -1,6 +1,6 @@
 This page will explain how to make music with in Amethyst Blocks is a semi-automated fashion.
 
-_Warning: This might be difficult without music theory knowledge and knowledge of music notation software._
+**Warning: This might be difficult without knowledge of music theory and music notation software.**
 
 For this example, I will use MuseScore. MuseScore is a music notation software that allows you to create digital sheet music.
 If you want to use already existing music, look at public domain sheet music. This can be downloaded without MuseScore pro.
