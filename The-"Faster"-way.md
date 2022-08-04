@@ -98,6 +98,7 @@ FSHARP1,A0,G1,FSHARP1,
 
 E1"
 
-_Command blocks can be used for entering such long strings._
-Now place down a command block to and add it to a song!
+_Command blocks can be used for entering long strings._
+
+Now place down a command block to and add it to a song! /amethyst get {songNumber} add {list-of-notes-goes-here}
 
