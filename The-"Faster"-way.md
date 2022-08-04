@@ -100,5 +100,5 @@ E1"
 
 _Command blocks can be used for entering long strings._
 
-Now place down a command block to and add it to a song! /amethyst get {songNumber} add {list-of-notes-goes-here}
+Now place down a command block to and add it to a song! /amethyst get {songNumber goes here} add {list-of-notes-goes-here}
 
