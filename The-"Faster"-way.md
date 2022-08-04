@@ -11,7 +11,7 @@ Minecraft's music system only allows for a two-octave range. So, we have to make
 
 F down to C is a perfect fourth, which is 5 half steps. Fur Elise is in A minor, so taking it down a perfect fourth would leave us in E minor, which has one sharp. I would suggest changing the key signature before transposing, because sometimes if you don’t, you will get unnecessary double-sharps and flats (as of now my program does not support double sharps and flats). We can transpose down to E minor by selecting the desired part of the melody and then pressing the down arrow 5 times. Our screen should now look like this.
 
-![](https://imgur.com/3vMAbfE)
+![Image](https://imgur.com/3vMAbfE)
 
 
 However, you may notice that our highest note is now a C5, which will not fit in Minecraft’s range of C0-C2. So, we selected the region again and press “Ctrl + down” 3 times, which will transpose the region down 3 octaves.
@@ -21,7 +21,7 @@ However, you may notice that our highest note is now a C5, which will not fit in
 
  Then click File > Export. You should then see a screen something like this:
 
-![](https://imgur.com/pgy0fLm)
+![Image](https://imgur.com/pgy0fLm)
 
 Click the “Export To” dropdown box and change it to “MusicXML”. Then, in the “MusicXML file type” dropdown box select “Uncompressed *.musicxml”. Export this to the MusicXMLs folder in the AmethystSongMusicXMLConverter directory. 
 
