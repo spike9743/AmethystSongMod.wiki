@@ -5,6 +5,8 @@ _Warning: This might be difficult without music theory knowledge and knowledge o
 For this example, I will use MuseScore. MuseScore is a music notation software that allows you to create digital sheet music.
 If you want to use already existing music, look at public domain sheet music. This can be downloaded without MuseScore pro.
 
+I will also be using an application I made called "MusicXMLConverter". It takes in MusicXML files and creates txt files that can be inserted into AmethystSong commands. Go [here](https://github.com/spike9743/AmethystSongMusicXMLConverter) to download the latest release.
+
 For this example, I will be using Beethoven’s Fur Elise. Here is a link: https://musescore.com/classicman/fur-elise. Download the song and open it MuseScore. We will only be looking at the most famous part of this piece (AKA measures 1-22).
 
 Minecraft's music system only allows for a two-octave range. So, we have to make the melody of Fur Elise fit within C0 to C2. Looking at the main melody in the treble clef, we see the highest note is F5, and the lowest note is C4 (technically the highest note is E6 but we don’t really need the E6 to communicate the melody). Since we want to leave room for the bass clef (in case we want to do a duet), we should transpose it down so that the F5 becomes a C2.
@@ -21,11 +23,10 @@ However, you may notice that our highest note is now a C5, which will not fit in
 
  Then click File > Export. You should then see a screen something like this:
 
-![Image](https://imgur.com/pgy0fLm)
+![Image](https://i.imgur.com/pgy0fLm.png)
 
-Click the “Export To” dropdown box and change it to “MusicXML”. Then, in the “MusicXML file type” dropdown box select “Uncompressed *.musicxml”. Export this to the MusicXMLs folder in the AmethystSongMusicXMLConverter directory. 
+Click the “Export To” dropdown box and change it to “MusicXML”. Then, in the “MusicXML file type” dropdown box select “Uncompressed *.musicxml”. Export this to the MusicXMLs folder in the MusicXMLConverter directory. You should be able to find it in Appdata\Roaming\MusicXMLConverter\MusicXMLs if you have installed it.
 
-I DONT KNOW HOW THIS PART IS GONNA WORK YET
 
 After the python script is done executing, check the “output” folder for a text file. This will contain the text that can be copypasted into a command. In our case, it will look like this:
 
@@ -38,6 +39,8 @@ B1,BFLAT1,B1,FSHARP1,A1,G1,
 E1,G1,B1,E1,
 FSHARP1,A1,G1,FSHARP1”
 ..and so on.
+
+**You will need to add a quote to the end of the list of notes if you do not copy the entire contents of the outputted .txt file**
 
 As of now, my program does not acknowledge repeat signs so we will have to do a little copy-pasting to remedy that. (I hope to automate this eventually). 
 
@@ -95,4 +98,6 @@ FSHARP1,A0,G1,FSHARP1,
 
 E1"
 
-Now place down a command block to and it to a song!
+_Command blocks can be used for entering such long strings._
+Now place down a command block to and add it to a song!
+
