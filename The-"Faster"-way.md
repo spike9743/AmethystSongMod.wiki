@@ -2,15 +2,16 @@ This page will explain how to make music with in Amethyst Blocks is a semi-autom
 
 _Warning: This might be difficult without music theory knowledge and knowledge of music notation software._
 
-For this example, I will use MuseScore. MuseScore is a music software that allows you to create sheet music digital sheet music.
+For this example, I will use MuseScore. MuseScore is a music notation software that allows you to create digital sheet music.
 If you want to use already existing music, look at public domain sheet music. This can be downloaded without MuseScore pro.
 
 For this example, I will be using Beethoven’s Fur Elise. Here is a link: https://musescore.com/classicman/fur-elise. Download the song and open it MuseScore. We will only be looking at the most famous part of this piece (AKA measures 1-22).
 
-The way minecraft works only allows for a two octave range. So, we have to make the melody of Fur Elise fit within C0 to C2. Looking at the main melody in the treble clef, we see the highest note is F5, and the lowest note is C4 (technically the highest note is E6 but we don’t really need the E6 to communicate the melody). Since we want to leave room for the bass clef (in case we want to do a duet), we should transpose it so that the F5 becomes a C2.
+Minecraft's music system only allows for a two-octave range. So, we have to make the melody of Fur Elise fit within C0 to C2. Looking at the main melody in the treble clef, we see the highest note is F5, and the lowest note is C4 (technically the highest note is E6 but we don’t really need the E6 to communicate the melody). Since we want to leave room for the bass clef (in case we want to do a duet), we should transpose it down so that the F5 becomes a C2.
 
-F down to C is a perfect fourth, which is 5 half steps. Fur Elise is in A minor, so taking it down a perfect fourth would leave us in E minor, which has one sharp. I would suggest changing the key signature before transposing, because sometimes if you don’t, you will get unnecessary double-sharps and flats. We can transpose down to E minor by selecting the desired part of the melody and then pressing the down arrow 5 times. Our screen should now look like this.
+F down to C is a perfect fourth, which is 5 half steps. Fur Elise is in A minor, so taking it down a perfect fourth would leave us in E minor, which has one sharp. I would suggest changing the key signature before transposing, because sometimes if you don’t, you will get unnecessary double-sharps and flats (as of now my program does not support double sharps and flats). We can transpose down to E minor by selecting the desired part of the melody and then pressing the down arrow 5 times. Our screen should now look like this.
 
+![](https://imgur.com/3vMAbfE)
 
 
 However, you may notice that our highest note is now a C5, which will not fit in Minecraft’s range of C0-C2. So, we selected the region again and press “Ctrl + down” 3 times, which will transpose the region down 3 octaves.
@@ -20,7 +21,7 @@ However, you may notice that our highest note is now a C5, which will not fit in
 
  Then click File > Export. You should then see a screen something like this:
 
-
+![](https://imgur.com/pgy0fLm)
 
 Click the “Export To” dropdown box and change it to “MusicXML”. Then, in the “MusicXML file type” dropdown box select “Uncompressed *.musicxml”. Export this to the MusicXMLs folder in the AmethystSongMusicXMLConverter directory. 
 
